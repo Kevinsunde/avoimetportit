@@ -1655,3 +1655,24 @@ body[data-page="ajankohtaset"] .section-inner {
     transform: none;
   }
 }
+
+/* Homepage notice linking to the Christmas Homes page (remove after the event). */
+.xmas-notice {
+  margin: 0 0 1rem;
+  text-align: center;
+}
+.xmas-notice a {
+  display: inline-block;
+  padding: 0.6rem 1.1rem;
+  border-radius: 999px;
+  background: #8b1e2d;
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+  line-height: 1.35;
+}
+.xmas-notice a:hover,
+.xmas-notice a:focus-visible {
+  background: #6e1723;
+  text-decoration: underline;
+}

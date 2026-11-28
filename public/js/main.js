@@ -16,8 +16,9 @@ const DEFAULT_STRINGS = {
     "hero.lead":
       "Avoimet portit ovat kulttuuritapahtuma kotipihoissa: vieraanvaraiset pihat, joita ei arjessa näe, kutsuvat tutustumaan vanhan puutalokaupungin kulttuurielämään ja kesäkuun kukkaloistoon.",
     "hero.photoCap": "Kesäinen puutarhapolku ja Kaptenskans Café — Avoimet portit -tunnelmaa.",
-    "home.documentTitle": "Avoimet portit 2026 – pihat ja puutarhat | Kristiinankaupunki",
-    "home.metaDescription": "Avoimet portit Kristiinankaupungissa 13.–14.6.2026: vanhan puutalokaupungin yksityiset pihat ja puutarhat avautuvat. Taidetta, musiikkia ja kahviloita.",
+    "home.documentTitle": "Avoimet portit ja Merikaupungin joulukodit | Kristiinankaupunki",
+    "home.metaDescription": "Merikaupungin joulukodit la 5.12.2026 klo 12–18 ja Avoimet portit 13.–14.6.2026: Kristiinankaupungin puutalokaupungin kodit ja pihat avautuvat vieraille.",
+    "home.xmasNotice": "Merikaupungin joulukodit la 5.12.2026 klo 12–18 – katso ohjelma ja kodit →",
     "hero.photoAlt": "Kesäinen puutarhapolku Kaptenskans Cafén pihalla Kristiinankaupungissa",
     "nav.info": "Käytännön tiedot",
     "info.documentTitle": "Käytännön tiedot – liput, aika ja paikka | Avoimet portit Kristiinankaupunki",
@@ -124,7 +125,7 @@ const DEFAULT_STRINGS = {
     "ajankohtaset.gardens.photoAlt": "Piha nro {number}, {hosts}",
     "joulukodit.h2": "Merikaupungin Joulukodit Kristiinankaupungissa",
     "joulukodit.backHome": "← Etusivulle",
-    "joulukodit.documentTitle": "Merikaupungin joulukodit – Avoimet portit | Kristiinankaupunki",
+    "joulukodit.documentTitle": "Merikaupungin joulukodit 5.12.2026 | Kristiinankaupunki",
     "joulukodit.metaDescription":
       "Merikaupungin joulukodit 5.12.2026 klo 12–18: kurkista jouluisiin koteihin Kristiinankaupungin puutalokaupungissa. Kirkkokadun joulu, Lucia ja jouluarpajaiset.",
     "joulukodit.info.opening": "Avoinna 5.12.2026 klo 12–18.",
@@ -250,8 +251,9 @@ const DEFAULT_STRINGS = {
     "hero.lead":
       "Öppna portar är ett kulturarrangemang i hembygdsgårdarna: välkomnande gårdar som du vanligtvis inte ser i vardagen bjuder in till kulturlivet i den gamla trästaden och juni månads blomsterprakt.",
     "hero.photoCap": "Somrig trädgårdsgång mot Kaptenskans Café — stämningen kring Öppna portar.",
-    "home.documentTitle": "Öppna portar 2026 – gårdar och trädgårdar | Kristinestad",
-    "home.metaDescription": "Öppna portar i Kristinestad 13–14.6.2026: den gamla trästadens privata gårdar och trädgårdar öppnas för besökare. Konst, musik och caféer.",
+    "home.documentTitle": "Öppna portar och Sjöstadens julhem | Kristinestad",
+    "home.metaDescription": "Sjöstadens julhem lö 5.12.2026 kl. 12–18 och Öppna portar 13–14.6.2026: hem och gårdar i Kristinestads gamla trästad öppnas för besökare.",
+    "home.xmasNotice": "Sjöstadens julhem lö 5.12.2026 kl. 12–18 – se program och hem →",
     "hero.photoAlt": "Somrig trädgårdsgång vid Kaptenskans Café i Kristinestad",
     "nav.info": "Praktisk information",
     "info.documentTitle": "Praktisk information – biljetter, tid och plats | Öppna portar Kristinestad",
@@ -358,7 +360,7 @@ const DEFAULT_STRINGS = {
     "ajankohtaset.gardens.photoAlt": "Gård nr {number}, {hosts}",
     "joulukodit.h2": "Sjöstadens Julhem i Kristinestad",
     "joulukodit.backHome": "← Till startsidan",
-    "joulukodit.documentTitle": "Sjöstadens julhem – Öppna portar | Kristinestad",
+    "joulukodit.documentTitle": "Sjöstadens julhem 5.12.2026 | Kristinestad",
     "joulukodit.metaDescription":
       "Sjöstadens julhem 5.12.2026 kl. 12–18: kika in i juldekorerade hem i Kristinestads gamla trästad. Kyrkogatans jul, Lucia och stort julotteri.",
     "joulukodit.info.opening": "Öppet 5.12.2026 kl. 12–18.",
@@ -484,8 +486,9 @@ const DEFAULT_STRINGS = {
     "hero.lead":
       "Open Gates is a cultural event in home yards: welcoming yards you rarely see in everyday life invite you to explore the cultural life of the old wooden town and June in full bloom.",
     "hero.photoCap": "A summer garden path toward Kaptenskans Café — the Open Gates spirit.",
-    "home.documentTitle": "Open Gates 2026 – gardens and courtyards | Kristinestad, Finland",
-    "home.metaDescription": "Open Gates in Kristinestad, Finland, 13–14 June 2026: private gardens and courtyards in the old wooden town open to visitors. Art, music and cafés.",
+    "home.documentTitle": "Open Gates and Christmas Homes | Kristinestad, Finland",
+    "home.metaDescription": "Christmas Homes in Kristinestad on Sat 5 Dec 2026, 12–18, and Open Gates on 13–14 June 2026: homes and gardens in the old wooden town open to visitors.",
+    "home.xmasNotice": "Christmas Homes in Kristinestad, Sat 5 Dec 2026, 12–18 – see the programme →",
     "hero.photoAlt": "A summer garden path at Kaptenskans Café in Kristinestad",
     "nav.info": "Practical info",
     "info.documentTitle": "Practical info – tickets, dates and location | Open Gates Kristinestad",
@@ -592,7 +595,7 @@ const DEFAULT_STRINGS = {
     "ajankohtaset.gardens.photoAlt": "Yard no. {number}, {hosts}",
     "joulukodit.h2": "Christmas Homes in the Coastal Town of Kristinestad",
     "joulukodit.backHome": "← Home",
-    "joulukodit.documentTitle": "Christmas homes – Open Gates | Kristinestad",
+    "joulukodit.documentTitle": "Christmas Homes in Kristinestad, 5 Dec 2026",
     "joulukodit.metaDescription":
       "Christmas Homes in Kristinestad, 5 Dec 2026, 12–18: step inside festively decorated homes in the old wooden town. Christmas street, Lucia and a raffle.",
     "joulukodit.info.opening": "Open on 5 Dec 2026, 12:00-18:00.",
