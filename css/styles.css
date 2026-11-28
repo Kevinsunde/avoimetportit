@@ -1656,23 +1656,161 @@ body[data-page="ajankohtaset"] .section-inner {
   }
 }
 
-/* Homepage notice linking to the Christmas Homes page (remove after the event). */
-.xmas-notice {
-  margin: 0 0 1rem;
+
+/* Homepage banner links to the Christmas Homes page. */
+.hero-banner-link {
+  display: block;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.hero-banner-link:hover,
+.hero-banner-link:focus-visible {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.18);
+}
+
+/* Christmas Homes map and location list (merikaupungin-joulukodit.html). */
+html:not([lang="fi"]) [data-only-lang="fi"],
+html:not([lang="sv"]) [data-only-lang="sv"],
+html:not([lang="en"]) [data-only-lang="en"] {
+  display: none;
+}
+
+.joulukodit-map-section {
+  padding-top: 1rem;
+}
+
+.jk-lead {
+  max-width: 46rem;
+  margin: 0 auto 2rem;
   text-align: center;
 }
-.xmas-notice a {
-  display: inline-block;
-  padding: 0.6rem 1.1rem;
-  border-radius: 999px;
-  background: #8b1e2d;
-  color: #fff;
-  font-weight: 600;
-  text-decoration: none;
-  line-height: 1.35;
+
+.jk-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 2rem;
+  align-items: start;
 }
-.xmas-notice a:hover,
-.xmas-notice a:focus-visible {
-  background: #6e1723;
-  text-decoration: underline;
+
+@media (min-width: 900px) {
+  .jk-layout {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  }
+  .jk-map {
+    position: sticky;
+    top: 5.5rem;
+  }
+}
+
+.jk-map {
+  margin: 0;
+}
+
+.jk-map .joulukodit-zoom {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: #fff;
+  box-shadow: var(--shadow);
+  cursor: zoom-in;
+  line-height: 0;
+}
+
+.jk-map img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.jk-map figcaption {
+  margin-top: 0.6rem;
+  font-size: 0.9rem;
+  text-align: center;
+  opacity: 0.75;
+}
+
+.jk-info {
+  display: flex;
+  gap: 0.85rem;
+  align-items: flex-start;
+  margin: 0 0 1.75rem;
+  padding: 1rem 1.15rem;
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius);
+  background: var(--color-surface);
+}
+
+.jk-list-title {
+  font-family: var(--font-serif);
+  font-size: 1.45rem;
+  color: var(--color-accent);
+  margin: 0 0 1rem;
+}
+
+.jk-list {
+  list-style: none;
+  margin: 0 0 2rem;
+  padding: 0;
+  display: grid;
+  gap: 1.1rem;
+}
+
+.jk-item {
+  display: flex;
+  gap: 0.85rem;
+  align-items: flex-start;
+}
+
+.jk-item > div {
+  min-width: 0;
+}
+
+.jk-item p {
+  margin: 0.2rem 0 0;
+}
+
+.jk-title {
+  margin: 0;
+  font-size: 1.05rem;
+  line-height: 1.35;
+  font-weight: 400;
+}
+
+.jk-addr {
+  color: #9b2232;
+  font-weight: 600;
+}
+
+.jk-name {
+  font-weight: 600;
+}
+
+.jk-mark {
+  flex: 0 0 auto;
+  display: inline-grid;
+  place-items: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: 1.05rem;
+  line-height: 1;
+  color: #3b2a2a;
+}
+
+.jk-mark--home {
+  background: radial-gradient(circle at 35% 30%, #fde3c4, #f0a35a);
+}
+
+.jk-mark--extra {
+  background: radial-gradient(circle at 35% 30%, #fde0ea, #e98aa8);
+}
+
+.jk-mark--info {
+  background: radial-gradient(circle at 35% 30%, #a6dba0, #3f8f45);
+  color: #fff;
 }

@@ -1,7 +1,7 @@
 {
   "_info": "Muokkaa vain tätä tiedostoa ja public/images/-kuvia. Älä poista lainausmerkkejä tai pilkkuja vahingossa — käytä JSON-validaattoria. Kehitys: npm run dev. Uudelleenluonti oletuksista: node scripts/export-site-content.mjs",
   "images": {
-    "heroBanner": "avoimet-portit-2026-banner.png",
+    "heroBanner": "joulukodit-2026-banner.jpg",
     "hero": "ap-hero-kaptenskans.jpg",
     "gallery": [
       {

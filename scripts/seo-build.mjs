@@ -137,6 +137,8 @@ function titleAndDescription(lang, page) {
 
 function translate(html, lang) {
   const b = STRINGS[lang];
+  // Blocks written separately per language (<!--only-lang:xx--> … <!--/only-lang:xx-->): keep only this page's language.
+  html = html.replace(/<!--only-lang:(\w+)-->\n?([\s\S]*?)<!--\/only-lang:\1-->\n?/g, (m, l, inner) => (l === lang ? inner : ""));
   // Text-only elements marked with data-i18n="key" (same rule as setLanguage in main.js)
   html = html.replace(
     /<([a-zA-Z][a-zA-Z0-9]*)(\s(?:[^>]*?\s)?data-i18n="([^"]+)"[^>]*)>([\s\S]*?)<\/\1>/g,
